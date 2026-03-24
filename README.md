@@ -1,0 +1,1 @@
+As you can see, this is a LSTM sequence length project aim to use different type of data with various sequence length to test the association between energy efficiency and LSTM preformance. There are code already prepared, please offer a main.py code with provides a window which i can input various sequence length and the main will test it automaticly for me
